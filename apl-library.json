@@ -1,0 +1,20 @@
+{
+  "name": "pyedflib",
+  "package": "pyEDFlib",
+  "version": "1.0.0",
+  "title": "مكتبة pyedflib — مكتبة pyedflib للغة APL للغة APL",
+  "description": "مكتبة pyedflib للغة APL. كلمات عربية للغة APL تلف حزمة pyedflib.",
+  "entry": "pyedflib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyEDFlib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyedflib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyedflib"
+}
